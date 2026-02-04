@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Желудь - Праздничное агентство</title>
+    <link rel="icon" type="image/x-icon" href="materials/common/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированные цветные шарики на фоне -->
+    <div class="floating-balls">
+        <div class="ball ball-1"></div>
+        <div class="ball ball-2"></div>
+        <div class="ball ball-3"></div>
+        <div class="ball ball-4"></div>
+        <div class="ball ball-5"></div>
+        <div class="ball ball-6"></div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="Материалы для сайта/Картинки для сайта/Логотип в шапку.png" alt="Желудь" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Главная</a></li>
+                <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+                <li><a href="characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="prices.html#shows-section" class="nav-link">Шоу-программы</a></li>
+                <li><a href="prices.html" class="nav-link">Цены</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="vacancies.html" class="nav-link">Вакансии</a></li>
+                <li><button class="btn btn-primary nav-contact-btn" id="contactBtn"><span>Связаться с нами</span></button></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Главная секция (Hero) -->
+    <section id="home" class="hero">
+        <div class="hero-leaf"></div>
+        <div class="hero-content container">
+            <div class="hero-text fade-in">
+                <h1 class="hero-title">Создаем незабываемые праздники!</h1>
+                <p class="hero-subtitle">Поздравляем, Вы нашли то, что искали: аниматоры, торты, шары, фотографы, фотозоны, видеографы, диджеи, кейтеринг и все, что захотите!</p>
+                <button class="btn btn-primary" id="heroContactBtn"><span>Заказать праздник</span></button>
+            </div>
+        </div>
+        <div class="hero-image fade-in-delay">
+            <div class="hero-characters-container">
+                <img src="Материалы для сайта/Персонажи на главный экран/Баг и кот.png" alt="Баг и кот" class="hero-characters active">
+                <img src="Материалы для сайта/Персонажи на главный экран/Единороги.png" alt="Единороги" class="hero-characters">
+                <img src="Материалы для сайта/Персонажи на главный экран/Псы.png" alt="Псы" class="hero-characters">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-slider index-services-slider">
+                <button class="services-slider-btn services-slider-prev index-services-slider-prev" aria-label="Предыдущая услуга">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="services-slider-container">
+                    <div class="services-slider-track services-grid" id="indexServicesSliderTrack">
+                <div class="service-card" data-service="1">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/1 аниматор.png" alt="Аниматор" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Аниматор</h3>
+                        <p>Профессиональные аниматоры на детский праздник в образах популярных персонажей.</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="2">
+                    <div class="service-image-top">
+                        <img src="materials/down.png" alt="Шоу программа" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Шоу программа</h3>
+                        <p>Захватывающее развлечение на Вашем мероприятии! Шоу мыльных пузырей, бумажное шоу, научное химическое шоу и многое другое станет отличным дополнением к празднику!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="3">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/3 торт.png" alt="Торт" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Торт</h3>
+                        <p>Сладкое украшение любого мероприятия</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="4">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/4 шарики.png" alt="Шарики" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Шарики</h3>
+                        <p>Воздушные шарики создадут яркую атмосферу праздника! Любые цвета, наборы, размер и букеты!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="5">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/5 видеограф.png" alt="Видеограф" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Видеограф</h3>
+                        <p>Самые яркие моменты вашего праздника в эффектном видеоролике! Снимем видео, которое Вы будете пересматривать вечно!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="6">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/6 фотограф.png" alt="Фотограф" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Фотограф</h3>
+                        <p>Запечатлите волшебные мгновения торжества навсегда! Качественные и эмоциональные фото на любом мероприятии — свадьба, семейный праздник, День Рождения или корпоратив!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="7">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/7 фотозона.png" alt="Фотозона" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Фотозона</h3>
+                        <p>Создайте яркие и запоминающиеся уголки для фотосессий!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="8">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/8 диджей.png" alt="Диджей" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Диджей</h3>
+                        <p>Идеальная музыкальная атмосфера вашего мероприятия!</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="9">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/9 декоратор.png" alt="Декор и оформление" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Декор и оформление</h3>
+                        <p>Оформим залы, столы, фотозоны, сцены и другие пространства с подбором декора под любую тематику и стиль.</p>
+                    </div>
+                </div>
+                <div class="service-card" data-service="10">
+                    <div class="service-image-top">
+                        <img src="Материалы для сайта/Желуди для услуг/10 повар.png" alt="Кейтеринг" class="service-acorn">
+                    </div>
+                    <div class="service-content">
+                        <h3>Кейтеринг</h3>
+                        <p>Изысканное меню для любого мероприятия: закуски, канапе, гарниры, детское меню, десерты, напитки, готовые боксы и многое другое!</p>
+                    </div>
+                </div>
+                    </div>
+                </div>
+                <button class="services-slider-btn services-slider-next index-services-slider-next" aria-label="Следующая услуга">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="services-slider-dots" id="indexServicesSliderDots">
+                    <!-- Точки навигации будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно услуги -->
+    <div id="serviceModal" class="service-modal">
+        <div class="service-modal-overlay"></div>
+        <div class="service-modal-content">
+            <button class="service-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="service-modal-body">
+                <div class="service-modal-image">
+                    <img id="modalServiceImage" src="" alt="">
+                </div>
+                <div class="service-modal-text">
+                    <h2 id="modalServiceTitle"></h2>
+                    <p id="modalServiceDescription"></p>
+                    <div class="service-modal-price" id="modalServicePrice"></div>
+                    <button class="service-modal-btn btn btn-primary" id="modalServiceButton"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="about-image-wrapper">
+            <img src="Материалы для сайта/Картинки для сайта/ПК/о нас (ПК).png" alt="О нас" class="about-main-image about-main-image-desktop">
+            <img src="Материалы для сайта/Картинки для сайта/Мобилка/о нас для мобилки.png" alt="О нас" class="about-main-image about-main-image-mobile">
+        </div>
+        <div class="about-text-banner">
+            <p>Мы вкладываем душу в то, что делаем, а ваши улыбки для нас - знак, что мы все делаем правильно!</p>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">Отзывы наших клиентов</h2>
+            <div class="reviews-slider">
+                <button class="reviews-slider-btn reviews-slider-prev" aria-label="Предыдущий отзыв">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="reviews-slider-container">
+                    <div class="reviews-slider-track" id="reviewsSliderTrack">
+                        <!-- Отзывы будут добавлены через JavaScript -->
+                    </div>
+                </div>
+                <button class="reviews-slider-btn reviews-slider-next" aria-label="Следующий отзыв">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="reviews-slider-dots" id="reviewsSliderDots">
+                    <!-- Точки навигации будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты и социальные сети -->
+    <section id="contacts" class="contacts-section">
+        <div class="container">
+            <h2 class="section-title">Мы всегда на связи</h2>
+            <div class="contacts-content">
+                <div class="social-networks-list">
+                    <a href="https://vk.com/zholud_rnd" target="_blank" rel="noopener noreferrer" class="social-network-link" aria-label="ВКонтакте">
+                        <img src="Материалы для сайта/Лого мессенджеров/vk-v2.png" alt="ВКонтакте" class="social-network-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/animator_rostov61" target="_blank" rel="noopener noreferrer" class="social-network-link" aria-label="Instagram">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="url(#instagram-gradient)" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="instagram-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#833AB4;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#E1306C;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FCAF45;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="https://ok.ru/group/70000037322388" target="_blank" rel="noopener noreferrer" class="social-network-link" aria-label="Одноклассники">
+                        <img src="Материалы для сайта/Лого мессенджеров/ok-sign-logo.png" alt="Одноклассники" class="social-network-icon-img">
+                    </a>
+                    <a href="https://wa.me/79287689213" target="_blank" rel="noopener noreferrer" class="social-network-link" aria-label="WhatsApp">
+                        <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="social-network-icon-img">
+                    </a>
+                    <a href="tel:+79287689213" target="_blank" rel="noopener noreferrer" class="social-network-link" aria-label="Max Messenger">
+                        <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="social-network-icon-img">
+                    </a>
+                </div>
+                <div class="contact-phones-wrapper">
+                    <a href="tel:+79287689213" class="contact-phone-link">+7 (928) 768-92-13</a>
+                    <a href="tel:+79614093670" class="contact-phone-link">+7 (961) 409-36-70</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-rights">&copy; 2024 Праздничное агентство "Желудь". Все права защищены.</p>
+                <div class="footer-logo">
+                    <img src="materials/down.png" alt="Желудь">
+                </div>
+                <p class="footer-relax">
+                    <span>Это просто</span>
+                    <span>подвал сайта,</span>
+                    <span>я тут отдыхаю</span>
+                    <span>после праздников</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно формы обратной связи -->
+    <div id="contactModal" class="contact-modal">
+        <div class="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="contact-modal-body">
+                <h2 class="contact-modal-title">Хотите оформить праздник?</h2>
+                
+                <div class="contact-section">
+                    <h3 class="contact-section-subtitle">Мы всегда на связи</h3>
+                    <div class="contact-methods">
+                        <a href="tel:+79287689213" class="contact-method">
+                            <div class="contact-method-icon phone-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="contact-method-info">
+                                <div class="contact-method-label">Телефон</div>
+                                <div class="contact-method-value">+7 (928) 768-92-13</div>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/79287689213" target="_blank" class="contact-method">
+                            <div class="contact-method-icon">
+                                <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="messenger-logo">
+                            </div>
+                            <div class="contact-method-info">
+                                <div class="contact-method-label">WhatsApp</div>
+                                <div class="contact-method-value">Написать в WhatsApp</div>
+                            </div>
+                        </a>
+                        <a href="https://t.me/Rostislav_zholudev" target="_blank" class="contact-method">
+                            <div class="contact-method-icon">
+                                <img src="Материалы для сайта/Лого мессенджеров/telegram-seeklogo.png" alt="Telegram" class="messenger-logo">
+                            </div>
+                            <div class="contact-method-info">
+                                <div class="contact-method-label">Telegram</div>
+                                <div class="contact-method-value">Написать в Telegram</div>
+                            </div>
+                        </a>
+                        <a href="tel:+79287689213" target="_blank" class="contact-method">
+                            <div class="contact-method-icon">
+                                <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="messenger-logo">
+                            </div>
+                            <div class="contact-method-info">
+                                <div class="contact-method-label">Max Messenger</div>
+                                <div class="contact-method-value">+7 (928) 768-92-13</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

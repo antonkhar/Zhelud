@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии - Желудь</title>
+    <link rel="icon" type="image/x-icon" href="materials/common/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированные цветные шарики на фоне -->
+    <div class="floating-balls">
+        <div class="ball ball-1"></div>
+        <div class="ball ball-2"></div>
+        <div class="ball ball-3"></div>
+        <div class="ball ball-4"></div>
+        <div class="ball ball-5"></div>
+        <div class="ball ball-6"></div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="Материалы для сайта/Картинки для сайта/Логотип в шапку.png" alt="Желудь" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Главная</a></li>
+                <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+                <li><a href="characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="prices.html#shows-section" class="nav-link">Шоу-программы</a></li>
+                <li><a href="prices.html" class="nav-link">Цены</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="vacancies.html" class="nav-link">Вакансии</a></li>
+                <li><button class="btn btn-primary nav-contact-btn" id="contactBtn"><span>Связаться с нами</span></button></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Присоединяйся к нашей команде!</h1>
+            <p class="page-subtitle">Работа аниматором, видеографом, фотографом в «Жёлудь»</p>
+            <p class="page-subtitle">Мы ищем ответственных и надежных людей, готовых создавать незабываемые праздники</p>
+        </div>
+    </section>
+
+    <!-- Основной контент вакансий -->
+    <section class="vacancies-section">
+        <div class="container">
+            <div class="vacancies-content">
+                <div class="vacancies-positions">
+                    <h3 class="vacancies-positions-title">Нам нужны:</h3>
+                    <div class="positions-list">
+                        <div class="position-card">
+                            <div class="position-icon">🎭</div>
+                            <div class="position-info">
+                                <h4>Аниматоры</h4>
+                                <p>Энергичные и веселые люди, готовые дарить радость детям и взрослым. Опыт приветствуется, но готовы обучить с нуля!</p>
+                            </div>
+                        </div>
+                        <div class="position-card">
+                            <div class="position-icon">📸</div>
+                            <div class="position-info">
+                                <h4>Фотографы</h4>
+                                <p>Профессионалы, умеющие ловить лучшие моменты праздника. Знание техники и желание создавать яркие кадры.</p>
+                            </div>
+                        </div>
+                        <div class="position-card">
+                            <div class="position-icon">🎥</div>
+                            <div class="position-info">
+                                <h4>Видеографы</h4>
+                                <p>Мастера видеосъемки и монтажа, способные превратить праздник в незабываемое видео. Опыт работы с камерой и программами монтажа.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vacancies-benefits">
+                    <h3 class="vacancies-benefits-title">Что мы предлагаем:</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-purple">🎓</div>
+                            <h4>Обучение и развитие</h4>
+                            <p>Обучим с нуля и сделаем из тебя профессионала. Мы инвестируем в твой рост и помогаем развивать нужные навыки.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-yellow">💰</div>
+                            <h4>Достойная оплата</h4>
+                            <p>Заработная плата выше, чем у других, оплачиваемое обучение и бонусы за отличную работу.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-orange">⏰</div>
+                            <h4>Свободный график</h4>
+                            <p>Работай в удобное для себя время, уделяя по 2-3 часа в день.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-blue">💼</div>
+                            <h4>Стабильная работа</h4>
+                            <p>Большое количество заказов позволит чувствовать тебя финансово комфортно и уверенно.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-pink">👥</div>
+                            <h4>Дружная команда</h4>
+                            <p>Стань частью креативной команды, где ценят идеи, поддерживают и вдохновляют друг друга.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon ball-green">⭐</div>
+                            <h4>Карьерный рост</h4>
+                            <p>Возможности для профессионального развития и продвижения в компании.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vacancies-cta">
+                    <h3 class="vacancies-cta-title">Готов стать частью команды?</h3>
+                    <p class="vacancies-cta-text">Пиши, если хочешь работать с нами! Мы всегда открыты для новых талантов и готовы обсудить возможности сотрудничества.</p>
+                    <button class="btn btn-primary vacancies-contact-btn" id="vacanciesContactBtn">
+                        <span>Связаться с нами</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно формы обратной связи -->
+    <div id="contactModal" class="contact-modal">
+        <div class="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="contact-modal-body">
+                <h2 class="contact-modal-title">Связаться с нами</h2>
+                <div class="contact-methods">
+                    <a href="tel:+79287689213" class="contact-method">
+                        <div class="contact-method-icon phone-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Телефон</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">WhatsApp</div>
+                            <div class="contact-method-value">Написать в WhatsApp</div>
+                        </div>
+                    </a>
+                    <a href="https://t.me/Rostislav_zholudev" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/telegram-seeklogo.png" alt="Telegram" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Telegram</div>
+                            <div class="contact-method-value">Написать в Telegram</div>
+                        </div>
+                    </a>
+                    <a href="tel:+79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Max Messenger</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-rights">&copy; 2024 Праздничное агентство "Желудь". Все права защищены.</p>
+                <div class="footer-logo">
+                    <img src="materials/down.png" alt="Желудь">
+                </div>
+                <p class="footer-relax">
+                    <span>Это просто</span>
+                    <span>подвал сайта,</span>
+                    <span>я тут отдыхаю</span>
+                    <span>после праздников</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="vacancies.js"></script>
+</body>
+</html>
+

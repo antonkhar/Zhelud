@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены - Желудь</title>
+    <link rel="icon" type="image/x-icon" href="materials/common/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированные цветные шарики на фоне -->
+    <div class="floating-balls">
+        <div class="ball ball-1"></div>
+        <div class="ball ball-2"></div>
+        <div class="ball ball-3"></div>
+        <div class="ball ball-4"></div>
+        <div class="ball ball-5"></div>
+        <div class="ball ball-6"></div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="Материалы для сайта/Картинки для сайта/Логотип в шапку.png" alt="Желудь" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Главная</a></li>
+                <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+                <li><a href="characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="prices.html#shows-section" class="nav-link">Шоу-программы</a></li>
+                <li><a href="prices.html" class="nav-link">Цены</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="vacancies.html" class="nav-link">Вакансии</a></li>
+                <li><button class="btn btn-primary nav-contact-btn" id="contactBtn"><span>Связаться с нами</span></button></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Главная секция (Hero) -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Прайс-лист</h1>
+            <p class="page-subtitle">Актуальные цены на все наши услуги</p>
+        </div>
+    </section>
+
+    <!-- Аниматоры -->
+    <section class="animators-section">
+        <div class="container">
+            <h2 class="section-title">Аниматоры</h2>
+            <div class="shows-list">
+                <div class="show-card" data-animator-id="1">
+                    <div class="show-image" style="background-image: url('materials/pricesAnimator/1 аниматор.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Один аниматор</h3>
+                        <p>от 4000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> любой персонаж до 10 детей
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Работа 1 час
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> поздравление от любимого героя
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> активные танцы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> тематические игры и конкурсы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> мыльные пузыри
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> подарки всем деткам
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> фото на полароид с именинником
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-animator-id="2">
+                    <div class="show-image" style="background-image: url('materials/pricesAnimator/2 аниматора.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Два аниматора</h3>
+                        <p>от 7500 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> любые персонажи до 30 детей
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Работа 1 час
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> поздравление от любимых героев
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> активные танцы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> тематические игры и конкурсы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> мыльные пузыри
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> подарки всем деткам
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> фото на полароид с именинником
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-animator-id="3">
+                    <div class="show-image" style="background-image: url('materials/pricesAnimator/команда.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Команда аниматоров</h3>
+                        <p>от 11000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> любые персонажи для масштабного праздника
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Работа 1 час
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> поздравление от любимых героев
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> активные танцы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> тематические игры и конкурсы
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> мыльные пузыри
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> подарки всем деткам
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> фото на полароид с именинником
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Шоу-программы -->
+    <section id="shows-section" class="shows-section">
+        <div class="container">
+            <h2 class="section-title">Шоу-программы</h2>
+            <div class="shows-list">
+                <div class="show-card" data-show-id="1">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/мыльное шоу 1.png')"></div>
+                    <div class="show-content">
+                        <h3>Шоу мыльных пузырей</h3>
+                        <p>6000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 1 года
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> до 30
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="2">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/бумажное шоу 4.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Бумажное шоу</h3>
+                        <p>от 9000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 2 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> до 50
+                            </div>
+                            <div class="show-detail">
+                                <strong>Количество аниматоров:</strong> два аниматора в любом образе
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="3">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/серебряное шоу.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Серебряное шоу</h3>
+                        <p>от 10500 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 2 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> до 50
+                            </div>
+                            <div class="show-detail">
+                                <strong>Количество аниматоров:</strong> два аниматора в любом образе
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="4">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/разноцветное шоу.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Разноцветное шоу</h3>
+                        <p>от 11500 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 2 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> до 50
+                            </div>
+                            <div class="show-detail">
+                                <strong>Количество аниматоров:</strong> два аниматора в любом образе
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="5">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/форт боярд 7.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Квест Форт Боярд</h3>
+                        <p>от 9000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 8 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> от 1 часа
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> до 40
+                            </div>
+                            <div class="show-detail">
+                                <strong>Количество аниматоров:</strong> два аниматора
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="6">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/Химик шоу 2.jpg')"></div>
+                    <div class="show-content">
+                        <h3>Научное химическое шоу</h3>
+                        <p>6000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 5 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> от 5
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="7">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/Аквагример 3.png')"></div>
+                    <div class="show-content">
+                        <h3>Аквагример</h3>
+                        <p>3000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 3 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> 5-10
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card" data-show-id="8">
+                    <div class="show-image" style="background-image: url('Материалы для сайта/Картинки для шоу программ/блестящие тату 8.png')"></div>
+                    <div class="show-content">
+                        <h3>Блестящие татуировки</h3>
+                        <p>3000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Возраст:</strong> от 2 лет
+                            </div>
+                            <div class="show-detail">
+                                <strong>Длительность:</strong> 35-40 минут
+                            </div>
+                            <div class="show-detail">
+                                <strong>Участники:</strong> 10-15
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно аниматора -->
+    <div id="animatorModal" class="show-modal">
+        <div class="show-modal-overlay"></div>
+        <div class="show-modal-content">
+            <button class="show-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="show-modal-body">
+                <div class="show-modal-gallery">
+                    <div class="show-gallery-main">
+                        <img id="modalAnimatorGalleryMain" src="" alt="">
+                    </div>
+                </div>
+                <div class="show-modal-info">
+                    <h2 id="modalAnimatorName"></h2>
+                    <div class="show-modal-details">
+                        <div class="show-modal-detail">
+                            <strong>Цена:</strong>
+                            <span id="modalAnimatorPrice"></span>
+                        </div>
+                        <div class="show-modal-detail">
+                            <strong>Описание:</strong>
+                            <span id="modalAnimatorDescription"></span>
+                        </div>
+                    </div>
+                    <div class="show-modal-program">
+                        <h3>Что входит в программу</h3>
+                        <ul id="modalAnimatorProgram"></ul>
+                    </div>
+                    <button class="btn btn-primary show-order-btn" id="modalAnimatorButton">
+                        <span>Заказать</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно услуги -->
+    <div id="serviceModal" class="show-modal">
+        <div class="show-modal-overlay"></div>
+        <div class="show-modal-content">
+            <button class="show-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="show-modal-body">
+                <div class="show-modal-gallery">
+                    <div class="show-gallery-main">
+                        <img id="modalServiceGalleryMain" src="" alt="">
+                    </div>
+                </div>
+                <div class="show-modal-info">
+                    <h2 id="modalServiceName"></h2>
+                    <div class="show-modal-details">
+                        <div class="show-modal-detail">
+                            <strong>Цена:</strong>
+                            <span id="modalServicePrice"></span>
+                        </div>
+                        <div class="show-modal-detail">
+                            <strong>Описание:</strong>
+                            <span id="modalServiceDescription"></span>
+                        </div>
+                    </div>
+                    <div class="show-modal-program">
+                        <h3>Что входит в услугу</h3>
+                        <ul id="modalServiceProgram"></ul>
+                    </div>
+                    <button class="btn btn-primary show-order-btn" id="modalServiceButton">
+                        <span>Заказать</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно пакета -->
+    <div id="packageModal" class="show-modal">
+        <div class="show-modal-overlay"></div>
+        <div class="show-modal-content">
+            <button class="show-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="show-modal-body">
+                <div class="show-modal-gallery">
+                    <div class="show-gallery-main">
+                        <img id="modalPackageGalleryMain" src="" alt="">
+                    </div>
+                </div>
+                <div class="show-modal-info">
+                    <h2 id="modalPackageName"></h2>
+                    <div class="show-modal-details">
+                        <div class="show-modal-detail">
+                            <strong>Цена:</strong>
+                            <span id="modalPackagePrice"></span>
+                        </div>
+                        <div class="show-modal-detail">
+                            <strong>Описание:</strong>
+                            <span id="modalPackageDescription"></span>
+                        </div>
+                    </div>
+                    <div class="show-modal-program">
+                        <h3>Что входит в пакет</h3>
+                        <ul id="modalPackageProgram"></ul>
+                    </div>
+                    <button class="btn btn-primary show-order-btn" id="modalPackageButton">
+                        <span>Заказать</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно шоу-программы -->
+    <div id="showModal" class="show-modal">
+        <div class="show-modal-overlay"></div>
+        <div class="show-modal-content">
+            <button class="show-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="show-modal-body">
+                <div class="show-modal-gallery">
+                    <div class="show-gallery-main">
+                        <img id="modalShowGalleryMain" src="" alt="">
+                    </div>
+                    <div class="show-gallery-thumbs" id="modalShowGalleryThumbs">
+                        <!-- Миниатюры будут добавлены через JavaScript -->
+                    </div>
+                </div>
+                <div class="show-modal-info">
+                    <h2 id="modalShowName"></h2>
+                    <div class="show-modal-details">
+                        <div class="show-modal-detail">
+                            <strong>Возраст:</strong>
+                            <span id="modalShowAge"></span>
+                        </div>
+                        <div class="show-modal-detail">
+                            <strong>Длительность:</strong>
+                            <span id="modalShowDuration"></span>
+                        </div>
+                        <div class="show-modal-detail">
+                            <strong>Участники:</strong>
+                            <span id="modalShowParticipants"></span>
+                        </div>
+                        <div class="show-modal-detail" id="modalShowAnimators" style="display: none;">
+                            <strong>Количество аниматоров:</strong>
+                            <span id="modalShowAnimatorsCount"></span>
+                        </div>
+                    </div>
+                    <div class="show-modal-description">
+                        <h3>Описание</h3>
+                        <p id="modalShowDescription"></p>
+                    </div>
+                    <div class="show-modal-program" id="showModalProgramContainer">
+                        <h3>Что входит в программу</h3>
+                        <ul id="modalShowProgram"></ul>
+                        <div id="modalShowProgram15" class="program-additional"></div>
+                        <div id="modalShowProgram2" class="program-additional"></div>
+                    </div>
+                    <button class="btn btn-primary show-order-btn" id="modalShowButton">
+                        <span>Заказать</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Услуги (слайдер) -->
+    <section class="services-slider-section">
+        <div class="container">
+            <h2 class="section-title">Услуги</h2>
+            <div class="services-slider">
+                <button class="services-slider-btn services-slider-prev" aria-label="Предыдущая услуга">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="services-slider-container">
+                    <div class="services-slider-track" id="servicesSliderTrack">
+                        <!-- Услуги будут добавлены через JavaScript -->
+                    </div>
+                </div>
+                <button class="services-slider-btn services-slider-next" aria-label="Следующая услуга">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="services-slider-dots" id="servicesSliderDots">
+                    <!-- Точки навигации будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Пакеты услуг -->
+    <section class="packages-section">
+        <div class="container">
+            <h2 class="section-title">Пакеты услуг</h2>
+            <div class="shows-list" id="packagesList">
+                <!-- Пакеты будут добавлены через JavaScript или вручную -->
+                <div class="show-card">
+                    <div class="show-image" style="background-image: url('materials/packs/лайт.png')"></div>
+                    <div class="show-content">
+                        <h3>Пакет "Базовый"</h3>
+                        <p>от 15000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> Идеальный вариант для небольшого праздника
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Один аниматор на 1 час
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Тематическое оформление
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Фотосессия
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image" style="background-image: url('materials/packs/х2.png')"></div>
+                    <div class="show-content">
+                        <h3>Пакет "Стандарт"</h3>
+                        <p>от 25000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> Комплексное решение для праздника
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Два аниматора на 1 час
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Шоу-программа на выбор
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Оформление и фотозона
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Фото и видео
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image" style="background-image: url('materials/packs/голд.png')"></div>
+                    <div class="show-content">
+                        <h3>Пакет "Премиум"</h3>
+                        <p>от 40000 Р</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> Максимальный набор услуг для незабываемого праздника
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Команда аниматоров
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Несколько шоу-программ
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Полное оформление
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Профессиональная фото и видеосъемка
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Диджей и музыкальное сопровождение
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image" style="background-image: url('materials/packs/платинум.png')"></div>
+                    <div class="show-content">
+                        <h3>Пакет "VIP"</h3>
+                        <p>расчет индивидуальный</p>
+                        <div class="show-details">
+                            <div class="show-detail">
+                                <strong>Описание:</strong> Эксклюзивный пакет с индивидуальным подходом
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Персональный менеджер
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Полный спектр услуг
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Индивидуальный дизайн
+                            </div>
+                            <div class="show-detail">
+                                <strong>•</strong> Все дополнительные услуги
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Важная информация -->
+    <section class="important-info-section">
+        <div class="container">
+            <h2 class="section-title">Важная информация</h2>
+            <div class="important-info-content">
+                <ul class="important-info-list">
+                    <li>Все цены указаны базовые и могут варьироваться в зависимости от сложности и длительности мероприятия</li>
+                    <li>Стоимость выезда за пределы города Ростов-на-Дону рассчитывается индивидуально в зависимости от расстояния и дня недели</li>
+                    <li>При заказе от 20 000 ₽ действует скидка 10%</li>
+                    <li>Все цены актуальны на 2025 год</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-rights">&copy; 2024 Праздничное агентство "Желудь". Все права защищены.</p>
+                <div class="footer-logo">
+                    <img src="materials/down.png" alt="Желудь">
+                </div>
+                <p class="footer-relax">
+                    <span>Это просто</span>
+                    <span>подвал сайта,</span>
+                    <span>я тут отдыхаю</span>
+                    <span>после праздников</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно формы обратной связи -->
+    <div id="contactModal" class="contact-modal">
+        <div class="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="contact-modal-body">
+                <h2 class="contact-modal-title">Связаться с нами</h2>
+                <div class="contact-methods">
+                    <a href="tel:+79287689213" class="contact-method">
+                        <div class="contact-method-icon phone-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Телефон</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">WhatsApp</div>
+                            <div class="contact-method-value">Написать в WhatsApp</div>
+                        </div>
+                    </a>
+                    <a href="https://t.me/Rostislav_zholudev" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/telegram-seeklogo.png" alt="Telegram" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Telegram</div>
+                            <div class="contact-method-value">Написать в Telegram</div>
+                        </div>
+                    </a>
+                    <a href="tel:+79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Max Messenger</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="shows.js"></script>
+</body>
+</html>

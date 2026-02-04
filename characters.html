@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Персонажи - Желудь</title>
+    <link rel="icon" type="image/x-icon" href="materials/common/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="Материалы для сайта/Картинки для сайта/Логотип в шапку.png" alt="Желудь" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Главная</a></li>
+                <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+                <li><a href="characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="prices.html#shows-section" class="nav-link">Шоу-программы</a></li>
+                <li><a href="prices.html" class="nav-link">Цены</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="vacancies.html" class="nav-link">Вакансии</a></li>
+                <li><button class="btn btn-primary nav-contact-btn" id="contactBtn"><span>Связаться с нами</span></button></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Главная секция (Hero) -->
+    <section class="page-hero">
+        <img src="Материалы для сайта/Баннер для сайта с персонажами.png" alt="Наши персонажи" class="page-hero-banner page-hero-banner-desktop">
+        <img src="materials/banner-mob.png" alt="Наши персонажи" class="page-hero-banner page-hero-banner-mobile">
+    </section>
+
+    <!-- Персонажи -->
+    <section class="characters-section">
+        <div class="container">
+            <div class="characters-header">
+                <h2 class="section-title">Аниматоры на детский День Рождения</h2>
+                <p class="characters-description">Более 50 героев из популярных мультиков и фильмов. Выберете героя, который отправится в приключение с Вашим ребенком!</p>
+            </div>
+            <!-- Фильтры -->
+            <div class="characters-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="boys">Персонажи для мальчиков</button>
+                <button class="filter-btn" data-filter="girls">Персонажи для девочек</button>
+            </div>
+
+            <!-- Слайдеры персонажей для мобильных -->
+            <div class="characters-sliders">
+                <div class="characters-slider-section" id="boysCharactersSection">
+                    <h3 class="category-title">Персонажи для мальчиков</h3>
+                    <div class="characters-slider">
+                        <button class="characters-slider-btn characters-slider-prev" aria-label="Предыдущий персонаж">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="characters-slider-container">
+                            <div class="characters-slider-track" id="boysCharactersTrack">
+                                <!-- Персонажи будут добавлены через JavaScript -->
+                            </div>
+                        </div>
+                        <button class="characters-slider-btn characters-slider-next" aria-label="Следующий персонаж">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="characters-slider-dots" id="boysCharactersDots">
+                            <!-- Точки навигации будут добавлены через JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="characters-slider-section" id="girlsCharactersSection">
+                    <h3 class="category-title">Персонажи для девочек</h3>
+                    <div class="characters-slider">
+                        <button class="characters-slider-btn characters-slider-prev" aria-label="Предыдущий персонаж">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="characters-slider-container">
+                            <div class="characters-slider-track" id="girlsCharactersTrack">
+                                <!-- Персонажи будут добавлены через JavaScript -->
+                            </div>
+                        </div>
+                        <button class="characters-slider-btn characters-slider-next" aria-label="Следующий персонаж">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="characters-slider-dots" id="girlsCharactersDots">
+                            <!-- Точки навигации будут добавлены через JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Список персонажей -->
+            <div class="characters-grid" id="charactersGrid">
+                <!-- Персонажи будут добавлены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно персонажа -->
+    <div id="characterModal" class="character-modal">
+        <div class="character-modal-overlay"></div>
+        <div class="character-modal-content">
+            <button class="character-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="character-modal-body">
+                <div class="character-modal-gallery">
+                    <div class="character-gallery-main">
+                        <img id="modalGalleryMain" src="" alt="">
+                    </div>
+                    <div class="character-gallery-thumbs" id="modalGalleryThumbs">
+                        <!-- Миниатюры будут добавлены через JavaScript -->
+                    </div>
+                </div>
+                <div class="character-modal-info">
+                    <h2 id="modalCharacterName"></h2>
+                    <div class="character-modal-age" id="modalCharacterAge"></div>
+                    <div class="character-modal-description">
+                        <h3>Описание</h3>
+                        <p id="modalCharacterDescription"></p>
+                    </div>
+                    <div class="character-modal-program">
+                        <h3>Что входит в программу на 1 час:</h3>
+                        <ul id="modalCharacterProgram"></ul>
+                        <div id="modalCharacterProgram15" class="program-additional"></div>
+                        <div id="modalCharacterProgram2" class="program-additional"></div>
+                    </div>
+                    <button class="btn btn-primary character-order-btn" id="modalCharacterButton">
+                        <span>Заказать</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно формы обратной связи -->
+    <div id="contactModal" class="contact-modal">
+        <div class="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="contact-modal-body">
+                <h2 class="contact-modal-title">Связаться с нами</h2>
+                <div class="contact-methods">
+                    <a href="tel:+79287689213" class="contact-method">
+                        <div class="contact-method-icon phone-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Телефон</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">WhatsApp</div>
+                            <div class="contact-method-value">Написать в WhatsApp</div>
+                        </div>
+                    </a>
+                    <a href="https://t.me/Rostislav_zholudev" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/telegram-seeklogo.png" alt="Telegram" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Telegram</div>
+                            <div class="contact-method-value">Написать в Telegram</div>
+                        </div>
+                    </a>
+                    <a href="tel:+79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Max Messenger</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-rights">&copy; 2024 Праздничное агентство "Желудь". Все права защищены.</p>
+                <div class="footer-logo">
+                    <img src="materials/down.png" alt="Желудь">
+                </div>
+                <p class="footer-relax">
+                    <span>Это просто</span>
+                    <span>подвал сайта,</span>
+                    <span>я тут отдыхаю</span>
+                    <span>после праздников</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="characters.js"></script>
+</body>
+</html>

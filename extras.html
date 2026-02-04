@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дополнительные услуги - Желудь</title>
+    <link rel="icon" type="image/x-icon" href="materials/common/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированные цветные шарики на фоне -->
+    <div class="floating-balls">
+        <div class="ball ball-1"></div>
+        <div class="ball ball-2"></div>
+        <div class="ball ball-3"></div>
+        <div class="ball ball-4"></div>
+        <div class="ball ball-5"></div>
+        <div class="ball ball-6"></div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="Материалы для сайта/Картинки для сайта/Логотип в шапку.png" alt="Желудь" class="logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Главная</a></li>
+                <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+                <li><a href="characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="prices.html#shows-section" class="nav-link">Шоу-программы</a></li>
+                <li><a href="prices.html" class="nav-link">Цены</a></li>
+                <li><a href="index.html#about" class="nav-link">О нас</a></li>
+                <li><a href="vacancies.html" class="nav-link">Вакансии</a></li>
+                <li><button class="btn btn-primary nav-contact-btn" id="contactBtn"><span>Связаться с нами</span></button></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Главная секция (Hero) -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Дополнительные услуги</h1>
+            <p class="page-subtitle">Всё для идеального праздника в одном месте</p>
+        </div>
+    </section>
+
+    <!-- Дополнительные услуги -->
+    <section class="extras-section">
+        <div class="container">
+            <div class="extras-grid">
+                <!-- Оформление -->
+                <div class="extra-category">
+                    <h2 class="category-title">Оформление праздника</h2>
+                    <div class="extras-list">
+                        <div class="extra-card">
+                            <div class="extra-icon ball-purple">🎈</div>
+                            <h3>Оформление шарами</h3>
+                            <p>Яркое оформление воздушными шарами любой сложности. Фигуры, арки, гирлянды и композиции. Различные тематики и цвета на ваш выбор.</p>
+                            <ul class="extra-features">
+                                <li>Фигурки из шаров</li>
+                                <li>Арки и гирлянды</li>
+                                <li>Тематическое оформление</li>
+                                <li>Доставка и установка</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-blue">🌸</div>
+                            <h3>Флористическое оформление</h3>
+                            <p>Элегантное оформление цветами и декоративными элементами. Букеты, композиции, бутоньерки и украшение помещения.</p>
+                            <ul class="extra-features">
+                                <li>Букеты и композиции</li>
+                                <li>Украшение столов</li>
+                                <li>Бутоньерки для гостей</li>
+                                <li>Цветочные арки</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-orange">🎨</div>
+                            <h3>Тематическое оформление</h3>
+                            <p>Полное тематическое оформление помещения под выбранную концепцию. Декорации, баннеры, фотозоны и аксессуары.</p>
+                            <ul class="extra-features">
+                                <li>Декорации и баннеры</li>
+                                <li>Фотозоны</li>
+                                <li>Тематический реквизит</li>
+                                <li>Доставка и монтаж</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Развлечения -->
+                <div class="extra-category">
+                    <h2 class="category-title">Развлечения и активность</h2>
+                    <div class="extras-list">
+                        <div class="extra-card">
+                            <div class="extra-icon ball-pink">🎯</div>
+                            <h3>Игровые зоны</h3>
+                            <p>Организация игровых зон для детей и взрослых. Настольные игры, активные игры, конкурсы и развлечения на любой вкус.</p>
+                            <ul class="extra-features">
+                                <li>Настольные игры</li>
+                                <li>Активные конкурсы</li>
+                                <li>Игровые призы</li>
+                                <li>Ведущий игр</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-purple">🎪</div>
+                            <h3>Аттракционы</h3>
+                            <p>Аренда детских аттракционов для праздника. Батуты, горки, бассейны с шариками и другие развлечения.</p>
+                            <ul class="extra-features">
+                                <li>Надувные батуты</li>
+                                <li>Детские горки</li>
+                                <li>Бассейны с шариками</li>
+                                <li>Установка и обслуживание</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-blue">🎮</div>
+                            <h3>VR-развлечения</h3>
+                            <p>Современные виртуальные развлечения для детей и взрослых. VR-игры, симуляторы и интерактивные программы.</p>
+                            <ul class="extra-features">
+                                <li>VR-очки и оборудование</li>
+                                <li>Разнообразные игры</li>
+                                <li>Инструктор</li>
+                                <li>Безопасное использование</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кейтеринг -->
+                <div class="extra-category">
+                    <h2 class="category-title">Кейтеринг и угощения</h2>
+                    <div class="extras-list">
+                        <div class="extra-card">
+                            <div class="extra-icon ball-orange">🍰</div>
+                            <h3>Торты и десерты</h3>
+                            <p>Вкусные торты на заказ и сладкий стол. Тематические десерты, капкейки, пирожные и другие угощения для вашего праздника.</p>
+                            <ul class="extra-features">
+                                <li>Тематические торты</li>
+                                <li>Сладкий стол</li>
+                                <li>Капкейки и пирожные</li>
+                                <li>Доставка и сервировка</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-pink">🍕</div>
+                            <h3>Кейтеринг</h3>
+                            <p>Полноценное обслуживание праздника. Горячие блюда, закуски, напитки и обслуживающий персонал.</p>
+                            <ul class="extra-features">
+                                <li>Горячие блюда</li>
+                                <li>Закуски и салаты</li>
+                                <li>Напитки и бар</li>
+                                <li>Обслуживающий персонал</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-purple">🍭</div>
+                            <h3>Кэнди-бар</h3>
+                            <p>Стильный кэнди-бар с конфетами и сладостями. Красивое оформление и разнообразие угощений для всех гостей.</p>
+                            <ul class="extra-features">
+                                <li>Разнообразие конфет</li>
+                                <li>Стильное оформление</li>
+                                <li>Тематическая подача</li>
+                                <li>Доставка и сервировка</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Техническое оснащение -->
+                <div class="extra-category">
+                    <h2 class="category-title">Техническое оснащение</h2>
+                    <div class="extras-list">
+                        <div class="extra-card">
+                            <div class="extra-icon ball-blue">🎤</div>
+                            <h3>Звуковое оборудование</h3>
+                            <p>Профессиональная звуковая система для любого мероприятия. Колонки, микрофоны, микшерный пульт и звукооператор.</p>
+                            <ul class="extra-features">
+                                <li>Профессиональная аппаратура</li>
+                                <li>Микрофоны для ведущего</li>
+                                <li>Микрофоны для гостей</li>
+                                <li>Звукооператор</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-orange">📺</div>
+                            <h3>Проекционное оборудование</h3>
+                            <p>Проекторы, экраны и видеостены для презентаций и развлечений. Полный комплект для мультимедийных мероприятий.</p>
+                            <ul class="extra-features">
+                                <li>Проекторы Full HD</li>
+                                <li>Экраны разных размеров</li>
+                                <li>Видеостены</li>
+                                <li>Монтаж и настройка</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-pink">💡</div>
+                            <h3>Освещение и эффекты</h3>
+                            <p>Профессиональное световое оформление и спецэффекты. Светодиодные панели, лазеры, дым-машины и другое оборудование.</p>
+                            <ul class="extra-features">
+                                <li>Светодиодное освещение</li>
+                                <li>Лазерные эффекты</li>
+                                <li>Дым-машины</li>
+                                <li>Светотехник</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Фото и видео -->
+                <div class="extra-category">
+                    <h2 class="category-title">Фото и видеосъемка</h2>
+                    <div class="extras-list">
+                        <div class="extra-card">
+                            <div class="extra-icon ball-purple">📸</div>
+                            <h3>Фотосъемка</h3>
+                            <p>Профессиональная фотосъемка вашего праздника. Обработка фотографий и готовый альбом в печатном и цифровом формате.</p>
+                            <ul class="extra-features">
+                                <li>Профессиональный фотограф</li>
+                                <li>Студийная обработка</li>
+                                <li>Печатный альбом</li>
+                                <li>Цифровые фотографии</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-blue">🎥</div>
+                            <h3>Видеосъемка</h3>
+                            <p>Видеосъемка мероприятия с последующим монтажом. Промо-ролик, полный фильм и моменты праздника в формате клипа.</p>
+                            <ul class="extra-features">
+                                <li>Профессиональная видеокамера</li>
+                                <li>Монтаж и обработка</li>
+                                <li>Промо-ролик</li>
+                                <li>Полный фильм праздника</li>
+                            </ul>
+                        </div>
+                        <div class="extra-card">
+                            <div class="extra-icon ball-orange">📱</div>
+                            <h3>Фотобудка</h3>
+                            <p>Интерактивная фотобудка для гостей. Мгновенные фотографии, стикеры, рамки и печать на память.</p>
+                            <ul class="extra-features">
+                                <li>Цифровая фотобудка</li>
+                                <li>Тематические рамки</li>
+                                <li>Мгновенная печать</li>
+                                <li>Оператор</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Создадим идеальный праздник вместе!</h2>
+            <p>Мы поможем с любыми дополнительными услугами для вашего мероприятия</p>
+            <a href="index.html#contacts" class="btn btn-primary">Заказать услуги</a>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-rights">&copy; 2024 Праздничное агентство "Желудь". Все права защищены.</p>
+                <div class="footer-logo">
+                    <img src="materials/down.png" alt="Желудь">
+                </div>
+                <p class="footer-relax">
+                    <span>Это просто</span>
+                    <span>подвал сайта,</span>
+                    <span>я тут отдыхаю</span>
+                    <span>после праздников</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно формы обратной связи -->
+    <div id="contactModal" class="contact-modal">
+        <div class="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" aria-label="Закрыть">&times;</button>
+            <div class="contact-modal-body">
+                <h2 class="contact-modal-title">Связаться с нами</h2>
+                <div class="contact-methods">
+                    <a href="tel:+79287689213" class="contact-method">
+                        <div class="contact-method-icon phone-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Телефон</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/whatsapp-sign-logo.png" alt="WhatsApp" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">WhatsApp</div>
+                            <div class="contact-method-value">Написать в WhatsApp</div>
+                        </div>
+                    </a>
+                    <a href="https://t.me/Rostislav_zholudev" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/telegram-seeklogo.png" alt="Telegram" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Telegram</div>
+                            <div class="contact-method-value">Написать в Telegram</div>
+                        </div>
+                    </a>
+                    <a href="tel:+79287689213" target="_blank" class="contact-method">
+                        <div class="contact-method-icon">
+                            <img src="Материалы для сайта/Лого мессенджеров/max-messenger-sign-logo.png" alt="Max Messenger" class="messenger-logo">
+                        </div>
+                        <div class="contact-method-info">
+                            <div class="contact-method-label">Max Messenger</div>
+                            <div class="contact-method-value">+7 (928) 768-92-13</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
